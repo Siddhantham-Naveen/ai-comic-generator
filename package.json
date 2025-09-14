@@ -1,0 +1,18 @@
+{
+  "name": "ai-comic-generator",
+  "version": "1.0.0",
+  "description": "Backend for the AI Comic Generator",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "concurrently \"npm:start-api\" \"npm:start-frontend\"",
+    "start-api": "vercel dev",
+    "start-frontend": "live-server ."
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2",
+    "live-server": "^1.2.2",
+    "node-fetch": "^3.3.2"
+  }
+}
+
